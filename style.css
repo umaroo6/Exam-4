@@ -2,6 +2,9 @@
     margin: 0;
   
 }
+p{
+    line-height: 1.6;
+}
 body{
    font-family: sans-serif;
   
@@ -104,6 +107,7 @@ body{
     gap: 150px;
 }
 .sec9{
+    padding-top: 70px;
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -113,4 +117,19 @@ body{
 }
 .sec9 i{
 font-size: 80px;
+
+}
+.sec10{
+    padding: 100px 120px;
+    
+     background-color: #F5F4FF;
+}
+.ss{
+    background-color: #EAE7FF;
+   border-radius: 30px;
+   border-bottom-right-radius: 150px;
+    display: flex;
+    justify-content: center;
+    padding: 50px;
+    gap: 100px;
 }
