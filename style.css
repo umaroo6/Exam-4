@@ -103,3 +103,14 @@ body{
     color: white;
     gap: 150px;
 }
+.sec9{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: #F5F4FF;
+    gap: 30px;
+    text-align: center;
+}
+.sec9 i{
+font-size: 80px;
+}
