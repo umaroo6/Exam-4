@@ -96,3 +96,10 @@ body{
     
      
 }
+.sec8{
+    display: flex;
+    justify-content: center;
+    background-color: #7967FF;
+    color: white;
+    gap: 150px;
+}
