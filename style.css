@@ -127,9 +127,16 @@ font-size: 80px;
 .ss{
     background-color: #EAE7FF;
    border-radius: 30px;
-   border-bottom-right-radius: 150px;
+   border-bottom-right-radius: 160px;
     display: flex;
     justify-content: center;
     padding: 50px;
     gap: 100px;
+}
+.sec11 i{
+    font-size: 64px;
+}
+.sec11{
+   
+    background-color: #F5F4FF;
 }
