@@ -166,3 +166,201 @@ font-size: 80px;
 .foot p{
     color: #ABA8C5;
 }
+.nn{
+    display: none;
+}
+@media(max-width:500px){
+    body{
+      margin: auto !important;
+     
+       
+    }
+    .nn{
+        display: flex !important;
+        gap: 10px;
+       
+    }
+    .nn img{
+        width: 46.54px !important;
+        height: 44px !important;
+    }
+    .head{
+        max-width: 100% !important;
+      
+    }
+    .head img{
+        width: 90px;
+        height: 40px;
+    }
+    
+    .h1{
+        display: none;
+    }
+    .h2{
+        display: none !important;
+    }
+    .sec1{
+        display: none;
+    }
+    .sec3{
+        max-width: 100%;
+        display: flex;
+        flex-direction: column;
+    }
+    .sec3 h1{
+        font-size: 30px !important;
+    }
+    .s1{
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+        align-items: center;
+        padding-bottom: 40px;
+    }
+     .s1 input{
+        margin-right: 30px;
+        width: 70%;
+     border-top-right-radius: 30px;
+     }
+      .s1 button{
+        width: 85%;
+     border-top-right-radius: 30px;
+     }
+     .s1 i{
+       left: -150px;
+       top: 40px;
+     }
+
+     .sec3 img{
+      width: 100%;
+     }
+     .sec4{
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+      
+     }
+     .sec4 div{
+        width: 70%;
+        margin-left: 20px;
+     }
+     .sec5 h1{
+        font-size: 32px !important;
+     }
+     .sec5{
+        display: flex;
+        flex-direction: column !important;
+     }
+     .sci{
+         display: flex;
+        flex-direction: column !important;
+     }
+     .sci img{
+        max-width: 110%;
+       margin: auto !important;
+       position: relative;
+       right: 50px;
+
+     }
+     .kk{
+        max-width: 100%;
+        display: flex !important;
+        padding: 10px 20px;
+     }
+     .t{
+        display: none;
+     }
+     .sci1{ 
+      position: relative;
+      bottom: 100px;
+        display: flex;
+        flex-direction: column;
+        max-width: 100%;
+       padding-left: 40px;
+      
+     }
+     .sci1 div{
+        padding: 10px 5px !important;
+        margin: 0 !important;
+     }
+     .sci3{
+        display: none;
+     }
+     .sci2{
+        display: flex !important;
+        text-align: center;
+        padding-bottom: 20px;
+     }
+     .pp1{
+        display: none;
+     }
+     .pp{
+        display: flex !important;
+     }
+     .sec6 h1{
+        font-size: 32px !important;
+     }
+     .hh1{
+        display: none;
+     }
+     .hh{
+        display: flex !important;
+        font-size: 32px !important;
+     }
+     .sd{
+        margin-top: 50px;
+        padding: 0;
+        display: flex !important;
+        max-width: 100%;
+        justify-content:center;
+        font-size: 12px !important;
+        padding-right: 20px;
+     }
+     .sd1{
+        max-width: 50%;
+        width: 112px;
+        height: 94px;
+
+     }
+     .sd2{
+        max-width: 80%;
+        width: 89px;
+        height: 120px;
+     }
+     .st{
+      
+        display: flex !important;
+        max-width: 100%;
+        padding: 50px 10px;
+     }
+     .sk{
+    display: flex !important;
+    padding: 10px 10px;
+}
+.pp1{
+    display: none !important;
+}
+.sec7{
+    display: flex;
+    flex-direction: column;
+    padding:10px 10px;
+    text-align: center;
+    max-width: 100%;
+  
+}
+.kk{
+    display: flex;
+    flex-direction: column;
+}
+
+}
+.sd{
+    display: none;
+}
+.st{
+    display: none;
+}
+.sk{
+    display: none;
+}
+
